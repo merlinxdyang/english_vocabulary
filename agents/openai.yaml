@@ -1,0 +1,7 @@
+interface:
+  display_name: "English Vocab Quiz"
+  short_description: "Build local English vocab quizzes"
+  default_prompt: "Use $english-vocab-quiz to generate a local quiz page from this vocabulary file."
+
+policy:
+  allow_implicit_invocation: true
